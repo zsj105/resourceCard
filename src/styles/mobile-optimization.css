@@ -1,0 +1,304 @@
+/* 资源卡项目 - 全局移动端优化样式 */
+
+/* Element Plus 抽屉组件移动端优化 */
+@media (max-width: 768px) {
+  .el-drawer {
+    border-radius: 20px 20px 0 0 !important;
+  }
+  
+  .el-drawer__header {
+    padding: 20px 20px 16px;
+    margin-bottom: 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  
+  .el-drawer__header .el-drawer__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+  }
+  
+  .el-drawer__body {
+    padding: 16px;
+    overflow-y: auto;
+  }
+  
+  .el-drawer__footer {
+    padding: 16px 20px;
+    border-top: 1px solid #f1f5f9;
+  }
+}
+
+/* Element Plus 对话框移动端优化 */
+@media (max-width: 768px) {
+  .el-dialog {
+    border-radius: 20px !important;
+    margin: 20px !important;
+    width: calc(100% - 40px) !important;
+    max-width: 400px;
+  }
+  
+  .el-dialog__header {
+    padding: 20px 20px 16px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  
+  .el-dialog__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+  }
+  
+  .el-dialog__body {
+    padding: 20px;
+  }
+  
+  .el-dialog__footer {
+    padding: 16px 20px;
+    border-top: 1px solid #f1f5f9;
+  }
+}
+
+/* Element Plus 表单移动端优化 */
+@media (max-width: 768px) {
+  .el-form-item__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    padding-bottom: 8px;
+  }
+  
+  .el-input__inner {
+    font-size: 15px;
+    height: 44px;
+    line-height: 44px;
+  }
+  
+  .el-textarea__inner {
+    font-size: 15px;
+    padding: 12px;
+  }
+  
+  .el-select {
+    width: 100%;
+  }
+  
+  .el-select .el-input__inner {
+    height: 44px;
+  }
+}
+
+/* Element Plus 按钮移动端优化 */
+@media (max-width: 768px) {
+  .el-button {
+    min-height: 44px;
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+  }
+  
+  .el-button--small {
+    min-height: 36px;
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  
+  .el-button--large {
+    min-height: 52px;
+    padding: 14px 24px;
+    font-size: 16px;
+  }
+}
+
+/* Element Plus 标签移动端优化 */
+@media (max-width: 768px) {
+  .el-tag {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  
+  .el-tag--small {
+    font-size: 11px;
+    padding: 2px 8px;
+  }
+}
+
+/* Element Plus 分页移动端优化 */
+@media (max-width: 768px) {
+  .el-pagination {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .el-pagination__total {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  
+  .el-pagination__sizes {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+  
+  .el-pagination.pagination-container {
+    padding: 16px 0;
+  }
+}
+
+/* Element Plus 表格移动端优化 */
+@media (max-width: 768px) {
+  .el-table {
+    font-size: 13px;
+  }
+  
+  .el-table__header th {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 12px 8px;
+    background-color: #f8fafc !important;
+  }
+  
+  .el-table__body td {
+    padding: 10px 8px;
+  }
+  
+  .el-table .cell {
+    padding: 0 8px;
+  }
+}
+
+/* Element Plus 消息提示优化 */
+@media (max-width: 768px) {
+  .el-message {
+    min-width: auto;
+    max-width: calc(100% - 40px);
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+}
+
+/* Element Plus 加载优化 */
+@media (max-width: 768px) {
+  .el-loading-mask {
+    border-radius: 16px;
+  }
+  
+  .el-loading-spinner .circular {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .el-loading-text {
+    font-size: 14px;
+    margin-top: 12px;
+  }
+}
+
+/* Element Plus 时间线优化 */
+@media (max-width: 768px) {
+  .el-timeline-item__content {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .el-timeline-item__timestamp {
+    font-size: 12px;
+    color: #94a3b8;
+  }
+}
+
+/* 滚动条美化 */
+@media (max-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+/* 输入框焦点状态 */
+@media (max-width: 768px) {
+  .el-input__wrapper:focus-within {
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important;
+  }
+  
+  .el-textarea__inner:focus {
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important;
+  }
+}
+
+/* 卡片悬浮效果 */
+@media (max-width: 768px) {
+  .card-hover-effect {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card-hover-effect:active {
+    transform: scale(0.98);
+  }
+}
+
+/* 触摸反馈 */
+@media (max-width: 768px) {
+  button,
+  .el-button,
+  .el-link {
+    -webkit-tap-highlight-color: transparent;
+    tap-highlight-color: transparent;
+    user-select: none;
+  }
+  
+  button:active,
+  .el-button:active {
+    opacity: 0.8;
+    transform: scale(0.95);
+  }
+}
+
+/* 优化触摸区域 */
+@media (max-width: 768px) {
+  .el-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  
+  .el-checkbox__inner {
+    width: 22px;
+    height: 22px;
+  }
+  
+  .el-radio__inner {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* 表格横向滚动优化 */
+@media (max-width: 768px) {
+  .el-table__body-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .el-table--scrollable-x .el-table__body-wrapper {
+    scrollbar-width: thin;
+  }
+}
